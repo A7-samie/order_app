@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "249735266406",
+    "project_id": "orderapp-db8fd",
+    "storage_bucket": "orderapp-db8fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249735266406:android:b223d33fe39cd4351d2da7",
+        "android_client_info": {
+          "package_name": "com.example.orderapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBe5VILNF4irYTx7zDm_IHL23NDoog_S4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
